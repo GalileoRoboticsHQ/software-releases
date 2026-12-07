@@ -1,29 +1,31 @@
-# Galileo Robotics 软件更新中心
+# Galileo Robotics Software Downloads
 
-在这里查看软件更新、版本说明和公开下载。
+Find software updates, release notes, and installation packages for Galileo Robotics products.
 
-## 软件下载
+## Download software
 
-打开 [版本发布页](https://github.com/GalileoRobotics/software-releases/releases)，选择适用于设备型号和操作系统的版本，在 **Assets（附件）** 中下载安装包。安装前请阅读该版本的兼容性和升级说明。
+1. Open [Releases](https://github.com/GalileoRobotics/software-releases/releases).
+2. Choose a version that supports your device model, operating system, and architecture.
+3. Review the release notes and installation instructions, then download the package under **Assets**.
 
-## 版本发布模板
+## Release notes template
 
-维护人员可将以下内容复制到新 Release 的说明中。上传安装包后，再发布对应版本。
+Maintainers can copy this template into a new GitHub Release and attach the installation packages before publishing.
 
 ```markdown
-## 软件与版本
-- 软件名称：
-- 版本号：
-- 适用设备型号：
-- 操作系统与架构：
+## Software and compatibility
+- Software name
+- Version
+- Supported device models
+- Operating systems and architectures
 
-## 更新内容
-- 新增与改进：
-- 修复问题：
-- 已知问题：
+## What’s changed
+- New features and improvements
+- Bug fixes
+- Known issues
 
-## 安装与升级
-- 升级前提：
-- 安装步骤：
-- 安装包文件名及 SHA-256：
+## Installation and upgrade
+- Prerequisites
+- Installation steps
+- Package filenames and SHA-256 checksums
 ```
